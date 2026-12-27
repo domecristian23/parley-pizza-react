@@ -1,0 +1,16 @@
+[
+  { "nombre": "Pizza muzzarella", "categoria": "pizzas", "precio": 9000, "imagen": "pizza-muzza.jpg", "descripcion": "Masa casera, salsa de tomate, abundante mozzarella y orégano." },
+  { "nombre": "Pizza napolitana", "categoria": "pizzas", "precio": 10500, "imagen": "pizza-napolitana.jpg", "descripcion": "Masa casera, salsa, mozzarella, tomate y pesto de ajo y albahaca." },
+  { "nombre": "Pizza calabresa", "categoria": "pizzas", "precio": 10500, "imagen": "pizza-calabresa.jpg", "descripcion": "Mozzarella con rodajas de salame picante y orégano." },
+  { "nombre": "Pizza cuatro quesos", "categoria": "pizzas", "precio": 11500, "imagen": "pizza-4-quesos.jpg", "descripcion": "Mozzarella, queso azul, cheddar y provolone gratinados." },
+  { "nombre": "Pizza especial", "categoria": "pizzas", "precio": 11500, "imagen": "pizza-especial.jpg", "descripcion": "Jamón, huevo duro rallado y tiras de morrón sobre mozzarella." },
+  { "nombre": "Fugazza con azul", "categoria": "pizzas", "precio": 11000, "imagen": "pizza-fugazza-azul.jpg", "descripcion": "Cebolla, mozzarella y queso azul sobre masa casera." },
+  { "nombre": "Hamburguesa simple", "categoria": "hamburguesas", "precio": 6500, "imagen": "hamburguesa-simple.jpg", "descripcion": "Pan de queso, medallón de carne y cheddar fundido. Incluye papas." },
+  { "nombre": "Hamburguesa completa", "categoria": "hamburguesas", "precio": 8500, "imagen": "hamburguesa-completa.jpg", "descripcion": "Pan de queso, carne, cheddar, lechuga, tomate y huevo frito. Incluye papas." },
+  { "nombre": "Doble crispy", "categoria": "hamburguesas", "precio": 9500, "imagen": "hamburguesa-doble-crispy.jpg", "descripcion": "Doble carne, doble cheddar y cebolla crispy. Incluye papas." },
+  { "nombre": "Cheddar y bacon", "categoria": "hamburguesas", "precio": 9500, "imagen": "hamburguesa-cheddar-bacon.jpg", "descripcion": "Doble carne con cheddar, bacon crocante y salsa. Incluye papas." },
+  { "nombre": "Triple Q", "categoria": "hamburguesas", "precio": 12000, "imagen": "hamburguesa-triple-q.jpg", "descripcion": "Tres medallones de carne con triple cheddar para los más hambrientos." },
+  { "nombre": "Papas fritas", "categoria": "papas", "precio": 4500, "imagen": "papas-fritas.jpg", "descripcion": "Porción clásica de papas fritas, doradas y crocantes." },
+  { "nombre": "Papas con cheddar", "categoria": "papas", "precio": 6000, "imagen": "papas-cheddar.jpg", "descripcion": "Papas fritas bañadas en salsa cheddar." },
+  { "nombre": "Papas cheddar y bacon", "categoria": "papas", "precio": 7000, "imagen": "papas-cheddar-bacon.jpg", "descripcion": "Papas fritas con cheddar y bacon, ideales para compartir." }
+]
