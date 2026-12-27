@@ -1,5 +1,5 @@
 // Capa de acceso a la API (MockAPI). Todas las funciones usan fetch y lanzan Error si algo falla.
-const API_URL = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
+const API_URL = (import.meta.env.VITE_API_URL || "https://6b312bca3e2ec0070e9db787.mockapi.io/productos").replace(/\/$/, "");
 
 async function request(path = "", options = {}) {
   if (!API_URL) {
