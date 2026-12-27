@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY || 08462b2a-71f0-404a-919a-ab4135c01a7b;
+const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY || "08462b2a-71f0-404a-919a-ab4135c01a7b";
 const INICIAL = { nombre: "", email: "", mensaje: "" };
 
 function validar({ nombre, email, mensaje }) {
