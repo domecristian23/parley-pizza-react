@@ -1,0 +1,195 @@
+/* =========================================================
+   Parley Pizza (React) - Estilos globales
+   Mobile first: base para celulares, ajustes en media queries
+   ========================================================= */
+
+/* ---------- Variables ---------- */
+:root {
+    --fondo: #171717;
+    --fondo-alt: #222;
+    --fondo-oscuro: #101010;
+    --amarillo: #f5c400;
+    --texto: #f5f5f5;
+    --texto-suave: #c9c9c9;
+    --borde: #383838;
+    --error: #ff6b6b;
+    --ok: #57d68d;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: "Roboto", Arial, sans-serif;
+    line-height: 1.6;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-bottom: 15px; font-size: 1.8rem; }
+
+.contenedor { width: 92%; max-width: 1100px; margin: 0 auto; }
+.seccion { padding: 48px 0; }
+.etiqueta { color: var(--amarillo); font-size: 0.85rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.titulo-pagina { margin-bottom: 20px; font-size: clamp(1.9rem, 6vw, 2.6rem); }
+.vacio { color: var(--texto-suave); }
+
+/* ---------- Botones ---------- */
+.boton {
+    display: inline-block;
+    padding: 11px 20px;
+    border: 2px solid var(--amarillo);
+    border-radius: 5px;
+    background: var(--amarillo);
+    color: var(--fondo);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.boton:hover { background: transparent; color: var(--amarillo); }
+.boton:disabled { opacity: 0.6; cursor: wait; }
+.boton-secundario { padding: 7px 14px; font-size: 0.9rem; }
+.boton-limpiar { border-color: #777; background: transparent; color: var(--texto); }
+.boton-limpiar:hover { border-color: var(--amarillo); color: var(--amarillo); }
+.boton-peligro { border-color: var(--error); background: transparent; color: var(--error); }
+.boton-peligro:hover { background: var(--error); color: var(--fondo); }
+
+/* ---------- Header y navegación ---------- */
+.encabezado { position: sticky; top: 0; z-index: 10; background: var(--fondo-oscuro); border-bottom: 2px solid var(--amarillo); }
+.encabezado-contenido { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 10px 0; }
+.marca { display: flex; align-items: center; gap: 10px; color: var(--amarillo); font-size: 1.2rem; font-weight: 700; }
+.marca img { width: 52px; height: 52px; object-fit: contain; }
+.navegacion { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; }
+.navegacion a { padding: 2px 0; border-bottom: 2px solid transparent; font-size: 0.95rem; }
+.navegacion a:hover, .navegacion a.active { color: var(--amarillo); border-bottom-color: var(--amarillo); }
+
+/* ---------- Portada (Hero) ---------- */
+.portada {
+    display: flex;
+    align-items: center;
+    min-height: 75vh;
+    padding: 50px 0;
+    background:
+        linear-gradient(90deg, rgba(16,16,16,0.92) 0%, rgba(16,16,16,0.55) 60%, rgba(16,16,16,0.25) 100%),
+        var(--portada-img) center / cover no-repeat;
+}
+.portada-texto { max-width: 520px; }
+.portada-texto h1 { margin: 12px 0; color: var(--amarillo); font-size: clamp(2.4rem, 8vw, 4.2rem); }
+.portada-texto > p:not(.etiqueta) { margin-bottom: 25px; color: #f0f0f0; font-size: 1.1rem; }
+
+/* ---------- Tarjetas de producto ---------- */
+.tarjetas { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 20px; }
+.tarjeta-producto {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 260px;
+    max-width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--borde);
+    border-radius: 9px;
+    background: var(--fondo-alt);
+}
+.tarjeta-producto > img { width: 100%; height: 200px; object-fit: cover; }
+.tarjeta-contenido { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: 18px; }
+.tarjeta-contenido h3 { color: var(--amarillo); font-size: 1.2rem; }
+.tarjeta-contenido p { flex: 1; color: #d0d0d0; }
+.tarjeta-pie { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.precio { color: var(--amarillo); font-size: 1.2rem; font-weight: 700; }
+.precio-grande { font-size: 1.8rem; }
+
+/* ---------- Filtros del menú ---------- */
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtro { padding: 7px 16px; border: 2px solid var(--borde); border-radius: 20px; background: transparent; color: var(--texto); font: inherit; cursor: pointer; }
+.filtro:hover { border-color: var(--amarillo); }
+.filtro.activo { border-color: var(--amarillo); background: var(--amarillo); color: var(--fondo); font-weight: 700; }
+
+/* ---------- Especialidades ---------- */
+.especialidades { background: var(--fondo-alt); }
+.especialidades-contenido { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 22px; }
+.especialidades-contenido article { flex: 1 1 230px; padding: 20px; border-left: 4px solid var(--amarillo); background: var(--fondo); }
+.especialidades-contenido h3 { margin-bottom: 8px; color: var(--amarillo); }
+.horarios { margin-top: 24px; color: var(--amarillo); }
+
+/* ---------- Detalle de producto ---------- */
+.detalle { display: flex; flex-direction: column; gap: 28px; }
+.detalle-imagen, .detalle-texto { flex: 1; min-width: 0; }
+.detalle-imagen img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 10px; }
+.detalle-texto { display: flex; flex-direction: column; gap: 14px; }
+.detalle-texto h1 { color: var(--amarillo); font-size: clamp(1.9rem, 6vw, 2.6rem); }
+
+/* ---------- Formularios ---------- */
+.formulario { padding: 22px; border-radius: 8px; background: var(--fondo-alt); }
+.formulario h2 { margin-bottom: 16px; }
+.campo { display: flex; flex-direction: column; gap: 6px; flex: 1; margin-bottom: 16px; min-width: 0; }
+.campo label { font-weight: 700; }
+.campo input, .campo select, .campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    background: #262626;
+    color: #fff;
+    font: inherit;
+}
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: 2px solid var(--amarillo); border-color: var(--amarillo); }
+.campo textarea { resize: vertical; }
+.fila-campos { display: flex; flex-wrap: wrap; gap: 0 16px; }
+.botones-formulario { display: flex; flex-wrap: wrap; gap: 10px; }
+.error-campo { color: var(--error); }
+
+/* ---------- Avisos y estados ---------- */
+.aviso { margin-bottom: 18px; padding: 12px 16px; border-radius: 6px; border: 1px solid; }
+.aviso-ok { color: var(--ok); border-color: var(--ok); background: rgba(87,214,141,0.08); }
+.aviso-error { color: var(--error); border-color: var(--error); background: rgba(255,107,107,0.08); }
+.estado { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 36px 0; text-align: center; }
+.estado-error { color: var(--error); }
+.spinner { width: 38px; height: 38px; border: 4px solid var(--borde); border-top-color: var(--amarillo); border-radius: 50%; animation: girar 0.8s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+
+/* ---------- Administración (CRUD) ---------- */
+.admin-contenido { display: flex; flex-direction: column; gap: 28px; align-items: stretch; }
+.admin-contenido .formulario { align-self: flex-start; width: 100%; }
+.admin-lista { min-width: 0; }
+.fila-producto {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    background: var(--fondo-alt);
+}
+.fila-producto > img { width: 64px; height: 64px; object-fit: cover; border-radius: 6px; }
+.fila-info { display: flex; flex: 1 1 140px; flex-direction: column; min-width: 0; }
+.fila-info span { color: var(--texto-suave); font-size: 0.9rem; text-transform: capitalize; }
+.fila-botones { display: flex; gap: 8px; }
+
+/* ---------- Contacto ---------- */
+.contacto-contenido { display: flex; flex-direction: column; gap: 28px; }
+.contacto-texto, .contacto-contenido .formulario { flex: 1; min-width: 0; }
+.contacto-texto p { margin: 12px 0; color: #d6d6d6; }
+.contacto-texto i { width: 25px; color: var(--amarillo); }
+
+/* ---------- Footer ---------- */
+.pie { background: var(--fondo-oscuro); border-top: 2px solid var(--amarillo); }
+.pie-contenido { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 22px 0; color: var(--texto-suave); text-align: center; }
+.pie i { color: var(--amarillo); }
+
+/* =========================================================
+   Escritorio (desde 768px)
+   ========================================================= */
+@media (min-width: 768px) {
+    .seccion { padding: 70px 0; }
+    .encabezado-contenido { flex-direction: row; justify-content: space-between; }
+    .detalle { flex-direction: row; align-items: center; }
+    .contacto-contenido { flex-direction: row; align-items: flex-start; gap: 45px; }
+    .admin-contenido { flex-direction: row; align-items: flex-start; }
+    .admin-contenido .formulario { flex: 0 0 380px; width: auto; position: sticky; top: 100px; }
+    .admin-lista { flex: 1; }
+    .pie-contenido { flex-direction: row; justify-content: space-between; }
+}
